@@ -1,0 +1,7 @@
+fastapi[standard] 
+pandas 
+joblib 
+catboost 
+scikit-learn
+imbalanced-learn
+category_encoders
