@@ -12,6 +12,13 @@ models_dict = load_all_models(TARGET_COLUMNS)
 
 app = FastAPI()
 
+app.add_middleware(
+    CORSMiddleware,
+    allow_origins=["*"],
+    allow_credentials=True,
+    allow_methods=["*"],
+    allow_headers=["*"],
+)
 
 @app.post("/get_info")
 async def get_info(lat: float, lon: float, date: str, hour: int):
