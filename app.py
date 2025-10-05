@@ -1,6 +1,7 @@
 import numpy as np
 import pandas as pd
 
+from fastapi.middleware.cors import CORSMiddleware
 from functions.data_function import create_features, load_all_models, make_predictions_json
 from fastapi import FastAPI
 
